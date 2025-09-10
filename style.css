@@ -58,3 +58,6 @@ main {
     border: 2px outset plum;
    /* object-fit: cover; */
 }
+.galeria-racas{
+    display: flex;
+}
